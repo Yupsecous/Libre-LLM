@@ -1,6 +1,6 @@
 ---
-description: 
-globs: 
+description: Frontend Development Rules
+globs: *.json
 alwaysApply: false
 ---
 Frontend Development
