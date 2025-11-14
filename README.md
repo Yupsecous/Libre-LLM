@@ -32,7 +32,7 @@
 
 1. **Clone the Repository**
    ```bash
-   git clone https://github.com/danny-avila/LibreChat.git
+   git clone https://github.com/Yupsecous/Libre-LLM.git
    cd LibreChat
    ```
 
@@ -214,7 +214,7 @@ Click on the thumbnail to open the video☝️
 ## 📝 Changelog
 
 Keep up with the latest updates by visiting the releases page and notes:
-- [Releases](https://github.com/danny-avila/LibreChat/releases)
+- [Releases](https://github.com/Yupsecous/Libre-LLM/releases)
 - [Changelog](https://www.librechat.ai/changelog) 
 
 **⚠️ Please consult the [changelog](https://www.librechat.ai/changelog) for breaking changes before updating.**
@@ -224,7 +224,7 @@ Keep up with the latest updates by visiting the releases page and notes:
 ## ⭐ Star History
 
 <p align="center">
-  <a href="https://star-history.com/#danny-avila/LibreChat&Date">
+  <a href="https://star-history.com/Yupsecous/Libre-LLM&Date">
     <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=danny-avila/LibreChat&type=Date&theme=dark" onerror="this.src='https://api.star-history.com/svg?repos=danny-avila/LibreChat&type=Date'" />
   </a>
 </p>
@@ -251,8 +251,8 @@ If you'd like to help translate LibreChat into your language, we'd love your con
 
 ## 💖 This project exists in its current state thanks to all the people who contribute
 
-<a href="https://github.com/danny-avila/LibreChat/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=danny-avila/LibreChat" />
+<a href="https://github.com/Yupsecous/Libre-LLM/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=Yupsecous/Libre-LLM" />
 </a>
 
 ---
